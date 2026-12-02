@@ -15,4 +15,10 @@ Sem **Samo Felc** (17), doma iz **Črnega Vrha nad Idrijo**. Obiskujem **Elektro
 
 ## 🌐 Najdeš me tukaj
 * 📸 **Instagram:** [@samo.felc](https://www.instagram.com/samo.felc/)
+* ## 💻 Programi in orodja, ki jih poznam
+
+* **Razvoj & splet:** Apache NetBeans (Java), HTML / CSS
+* **Mreže & sistemi:** Cisco Packet Tracer, MikroTik WinBox, Linux Ubuntu, Hyper-V
+* **3D, grafika & video:** Adobe Substance 3D Painter, Adobe Photoshop, Adobe Illustrator, Blender, Adobe Premiere Pro, CapCut
+* **Simulatorji & igre:** Assetto Corsa Competizione, Microsoft Flight Simulator 2024, DCS World, Euro Truck Simulator 2, Farming Simulator 25
 
